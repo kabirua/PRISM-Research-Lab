@@ -11,7 +11,7 @@ window.LAB_DATA = {
             {
       "date": "2026-11-19",
       "title": "Cybersecurity and Plant Stress Abstracts Submitted to URDC",
-      "description": "Natwange Chiwele and Luice Khamboo submitted two URDC abstracts on cybersecurity and AI robustness, and image-based plant stress analysis, respectively.",
+      "description": "Natwange and Luice submitted two URDC abstracts on cybersecurity and AI robustness, and image-based plant stress analysis, respectively.",
       "url": "https://wvstateu.edu/college-of-business-sciences-and-technology/about/undergraduate-research-day/",
     },
         {
