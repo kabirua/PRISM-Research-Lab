@@ -8,6 +8,12 @@ window.LAB_DATA = {
     "projects": 3
   },
   "news": [
+            {
+      "date": "2026-11-19",
+      "title": "Cybersecurity and Plant Stress Research Abstracts Submitted to URDC",
+      "description": "Natwange Chiwele and Luice Khamboo submitted two URDC abstracts on cybersecurity and AI robustness, and image-based plant stress analysis, respectively.",
+      "url": "https://wvstateu.edu/college-of-business-sciences-and-technology/about/undergraduate-research-day/",
+    },
         {
       "date": "2026-09-26",
       "title": "Drought-Spec-Net submitted to Scientific Reports",
