@@ -24,7 +24,7 @@ window.LAB_RESEARCH = [
   },
   {
     "title": "LeafyVGG-16: Transfer Learning for Plant Disease Detection with Cyber Risk Analysis",
-    "description": "Natwange Chiwele, Eddie Sweeney, and Kabir Hossain. 2026 IEEE Global Humanitarian Technology Conference (GHTC), pp. 1–8, 2026. Conference paper.",
+    "description": "Natwange Chiwele, Eddie Sweeney, and Kabir Hossain. 2026 IEEE Global Humanitarian Technology Conference (GHTC), pp. 1–8, 2026. Peer-Reviewed Conference Paper.",
     "image": "",
     "links": [
   {
