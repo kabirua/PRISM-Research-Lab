@@ -24,12 +24,12 @@ window.LAB_RESEARCH = [
   },
   {
     "title": "LeafyVGG-16: Transfer Learning for Plant Disease Detection with Cyber Risk Analysis",
-    "description": "N. Chiwele, E. Sweeney, and K. Hossain. Accepted at the IEEE Global Humanitarian Technology Conference (GHTC), 2026. Preprint available on bioRxiv.",
+    "description": "Natwange Chiwele, Eddie Sweeney, and Kabir Hossain. 2026 IEEE Global Humanitarian Technology Conference (GHTC), pp. 1–8, 2026. Conference paper.",
     "image": "",
     "links": [
   {
-    "url": "https://www.biorxiv.org/content/10.64898/2026.05.13.724946v1.full.pdf",
-    "linkText": "View preprint →"
+    "url": "https://ieeexplore.ieee.org/document/11798190",
+    "linkText": "View paper →"
   },
   {
     "url": "https://github.com/PRISM-Research-Lab/LeafyVGG-16-GHTC-26-",
